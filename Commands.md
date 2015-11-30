@@ -3,7 +3,7 @@
 ###!joke
 ###!tour
 ###!setmission (Admin Only)
-###!shopip (Admin Only)
+###!showip (Admin Only)
 ###!hideip (Admin Only)
 ###!songlisttime
 ###!souls
@@ -15,4 +15,4 @@
 ###!items
 ###!data[id].tickets
 ###!data[steamid]
-Made by Stophman0
+Bot made by Demipixel
