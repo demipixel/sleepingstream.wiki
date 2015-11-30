@@ -1,0 +1,9 @@
+!tour
+!ip
+!timeuntil
+!demibot
+#demi
+!ducks
+!souls
+!tickets
+!joke
