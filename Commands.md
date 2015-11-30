@@ -1,8 +1,17 @@
-#!tour
-#!ip
-#!timeuntil
-#!demibot
-#!ducks
-#!souls
-#!tickets
-#!joke
+# !extrasongrequest
+!demibot
+!joke
+!tour
+!setmission (Admin Only)
+!shopip (Admin Only)
+!hideip (Admin Only)
+!songlisttime
+!souls
+!tickets
+!timeuntil (Song Name Here)
+!500
+!duck (Faayyuul only!)
+!server
+!items
+!data[id].tickets
+!data[steamid]
