@@ -4,7 +4,9 @@
 ###!tour
 ###!setmission (Admin Only)
 ###!showip (Admin Only)
+Makes the IP visible 
 ###!hideip (Admin Only)
+Hides the IP
 ###!songlisttime
 ###!souls
 ###!tickets
@@ -13,6 +15,5 @@
 ###!duck (Faayyuul only!)
 ###!server
 ###!items
-###!data[id].tickets
-###!data[steamid]
 Bot made by Demipixel
+Wiki page made by Stophman0
