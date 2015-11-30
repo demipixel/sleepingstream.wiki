@@ -1,8 +1,8 @@
-!tour
-!ip
-!timeuntil
-!demibot
-!ducks
-!souls
-!tickets
-!joke
+#!tour
+#!ip
+#!timeuntil
+#!demibot
+#!ducks
+#!souls
+#!tickets
+#!joke
