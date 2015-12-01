@@ -26,8 +26,6 @@ Makes Demi's favorite song play.
 Quak!
 ###!server
 The server the person is on.
-###!items
-IDK what this dose. But it shows the stats for something.
 
 ####Bot made by Demipixel
 Person who made Demibot.
