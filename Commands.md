@@ -33,7 +33,7 @@ Quak!
 ###!server
 The server the person is on.
 
-## ****Bot made by Demipixel
+## **** Bot made by Demipixel
 Person who made Demibot.
-## ****Wiki page made by Stophman0
+## **** Wiki page made by Stophman0
 The person who drives Demi crazy.
