@@ -1,3 +1,9 @@
+###!bearluck 
+Gives bear the luck vavle gives him.
+###!hooked 
+Songrequest a song.
+###!bearfact
+A fact about bears.
 ###!extrasongrequest
 Dose an extra song request.
 ###!demibot
