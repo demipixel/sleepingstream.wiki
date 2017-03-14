@@ -1,39 +1,39 @@
-###!bearluck 
+### !bearluck 
 Gives bear the luck vavle gives him.
-###!hooked 
+### !hooked 
 Songrequest a song.
-###!bearfact
+### !bearfact
 A fact about bears.
-###!extrasongrequest
+### !extrasongrequest
 Dose an extra song request.
-###!demibot
+### !demibot
 Hey, @personwhosaidthecommand
-###!joke
+### !joke
 Tells an joke.
-###!tour
+### !tour
 Shows current tour.
-###!setmission (Admin Only)
+### !setmission (Admin Only)
 Sets the mission in case it breaks.
-###!showip (Admin Only)
+### !showip (Admin Only)
 Makes the IP visible 
-###!hideip (Admin Only)
+### !hideip (Admin Only)
 Hides the IP
-###!songlisttime
+### !songlisttime
 Current time of songs in queue.
-###!souls
+### !souls
 Displays the amount of souls the person has.
-###!tickets
+### !tickets
 Displays the amounts of tickets the person has.
-###!timeuntil (Song Name Here)
+### !timeuntil (Song Name Here)
 Displays the time until your song
-###!500
+### !500
 Makes Demi's favorite song play.
-###!duck (Faayyuul only!)
+### !duck (Faayyuul only!)
 Quak!
-###!server
+### !server
 The server the person is on.
 
-#Bot made by Demipixel
+# Bot made by Demipixel
 Person who made Demibot.
-##Wiki page made by Stophman0
-The person who drives Demi crazy.
+## Wiki page made by Stophman0
+Ugly kid
