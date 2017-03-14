@@ -33,7 +33,8 @@ Quak!
 ### !server
 The server the person is on.
 
-# Bot made by Demipixel
+# Cedits
+### Bot made by Demipixel
 Person who made Demibot.
-## Wiki page made by Stophman0
+### Wiki page made by Stophman0
 Ugly kid
